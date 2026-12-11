@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="banner.svg" alt="Md Jakir Hussain" width="100%">
-</p>
+# Md Jakir Hussain
+
+<p align="center"><b>Data Science | Explainable AI | Human–AI Interaction</b></p>
 
 <p align="center"><sub>How people understand, evaluate and rely on AI</sub></p>
 
